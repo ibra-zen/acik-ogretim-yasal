@@ -1,6 +1,6 @@
 # Açık Ortaokul Çıkmış Sorular — Kullanıcı Sözleşmesi ve Gizlilik Politikası
 
-**Paket Adı:** `com.acikortaokul.sorular`  
+**Paket Adı:** `com.acikortaokul`  
 **Yürürlük Tarihi:** 1 Ocak 2027  
 **İletişim:** ibrazen@gmail.com
 
